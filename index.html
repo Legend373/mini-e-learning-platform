@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LearnHub - Mini E-Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <div class="logo">LearnHub</div>
+        <nav>
+          <ul>
+            <li><a href="#" id="nav-home">Home</a></li>
+            <li><a href="#" id="nav-login">Login</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Home Page -->
+      <div id="home-page">
+        <h1 class="page-title">Available Courses</h1>
+        <div class="course-grid" id="course-list">
+          <!-- Courses will be dynamically inserted here -->
+        </div>
+      </div>
+
+      <!-- Course Detail Page -->
+      <div id="course-detail-page" class="hidden">
+        <div class="course-detail">
+          <div class="course-header">
+            <div class="course-detail-image" id="detail-course-image">
+              Course Image
+            </div>
+            <div class="course-info">
+              <h1 class="course-detail-title" id="detail-course-title">
+                Course Title
+              </h1>
+              <p class="course-instructor" id="detail-course-instructor">
+                Instructor: John Doe
+              </p>
+              <p id="detail-course-description">
+                Course description goes here.
+              </p>
+              <div class="progress-container">
+                <div class="progress-bar">
+                  <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <div class="progress-text" id="progress-text">0% Complete</div>
+              </div>
+              <button class="btn btn-complete" id="mark-complete-btn">
+                Mark as Complete
+              </button>
+              <button class="btn btn-secondary" id="back-to-courses">
+                Back to Courses
+              </button>
+            </div>
+          </div>
+
+          <div class="lessons-section">
+            <h2 class="lessons-title">Course Lessons</h2>
+            <ul class="lesson-list" id="lesson-list">
+              <!-- Lessons will be dynamically inserted here -->
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Login/Signup Page -->
+      <div id="auth-page" class="hidden">
+        <div class="auth-container">
+          <h2 class="auth-title" id="auth-title">Login to Your Account</h2>
+          <form id="auth-form">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" required />
+            </div>
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input type="password" id="password" required />
+            </div>
+            <div class="form-group hidden" id="confirm-password-group">
+              <label for="confirm-password">Confirm Password</label>
+              <input type="password" id="confirm-password" />
+            </div>
+            <button type="submit" class="btn" id="auth-submit">Login</button>
+          </form>
+          <div class="auth-switch">
+            <span id="auth-switch-text">Don't have an account? </span>
+            <a href="#" id="auth-switch-link">Sign up</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2023 LearnHub - Mini E-Learning Platform</p>
+    </footer>
+
+    <script src="js/courses.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
